@@ -27,3 +27,4 @@ print("Indices where x >= y:", indices[0])
 ![Output](NumPy%20Program-Find%20Indices%20Where%20Elements%20in%20Array%20x%20are%20Greater%20Than%20or%20Equal%20to%20Corresponding%20Elements%20in%20Array%20y.png)
 
 ## Result
+Thus the program is successfully executed.
