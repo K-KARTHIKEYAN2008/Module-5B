@@ -33,3 +33,4 @@ print(sorted_arr)
 ![Output](NumPy%20Program-Column-wise%20Sorting%20of%20a%202D%20Array.png)
 
 ## Result
+Thus the program is successfully executed.
