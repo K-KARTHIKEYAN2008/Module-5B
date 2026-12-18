@@ -38,3 +38,4 @@ print(result)
 ![Output](Pandas%20Program-Join%20Two%20DataFrames%20Along%20Rows.png)
 
 ## Result
+Thus the program is successfully executed.
