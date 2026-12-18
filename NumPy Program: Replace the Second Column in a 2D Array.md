@@ -32,3 +32,4 @@ print(arr)
 ![Output](NumPy%20Program-Replace%20the%20Second%20Column%20in%20a%202D%20Array.png)
 
 ## Result
+Thus the program is successfully executed.
